@@ -1,3 +1,5 @@
-This Week came up with the Team name JJC (aka Team 69). Also made the slack channel jjc and invited everyone to it. Make the GitHub Repository and invited everyone to it. Talked to team mates about rules on slack and exchanged contact info with team mates. Discussed making a web page for Computer Science club. Still need DR. LI's permission to do this capstone project. Discussed who will be a team caption.  
+1st week - This Week came up with the Team name JJC (aka Team 69). Also made the slack channel jjc and invited everyone to it. Make the GitHub Repository and invited everyone to it. Talked to team mates about rules on slack and exchanged contact info with team mates. Discussed making a web page for Computer Science club. Still need DR. LI's permission to do this capstone project. Discussed who will be a team caption.  
 By next week hoping to talk to DR. LI about getting the project approved and being able to outline the project. And get everyone set up to start getting project ready.
+
+2nd week - discussed what our ACTION/RPG game will be like. agreed to use the Unity Game Engine for our game. next week will need to get everyone the same unity on their laptop and visual studio community edition 2017 for the C# scripting. 
 
