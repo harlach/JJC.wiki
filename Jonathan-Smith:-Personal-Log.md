@@ -1,2 +1,10 @@
-During our first meeting, our group exchanged contact information and began discussing some possible project topics.
+First Meeting:
+    During our first meeting, our group exchanged contact information and began discussing some possible project topics.
 We also began the process of creating our GitHub and Slack accounts.
+
+Second Meeting:
+    During this meeting, we finished the process of getting everyone connected to Slack and GitHub. We also narrowed the topic of our project, and decided that we would create a RPG using the Unity Platform. Furthermore, we spoke about some different things we could do within our game.
+
+Third Meeting: 9/18/2017 - 1:00 P.M.
+    During this meeting, we further discussed the overall layout of the game, possible story options, different systems that will implemented in the game, and the personas for the upcoming milestone due on the 25th. As for my individual progression, I downloaded the Unity platform and began familiarizing with the different features available within it.
+
