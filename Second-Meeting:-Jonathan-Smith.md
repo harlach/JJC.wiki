@@ -1,1 +1,0 @@
-During this meeting, we finished the process of getting everyone connected to Slack and GitHub. We also narrowed the topic of our project, and decided that we would create an RPG using the Unity Platform. Furthermore, we spoke about some different things we could do within our game.
