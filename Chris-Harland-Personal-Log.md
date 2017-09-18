@@ -2,5 +2,7 @@
 By next week hoping to talk to DR. LI about getting the project approved and being able to outline the project. And get everyone set up to start getting project ready.
 
 2nd week, Wednesday 1:00PM - discussed what our ACTION/RPG game will be like. agreed to use the Unity Game Engine for our game. next week will need to get everyone the same unity on their laptop and visual studio community edition 2017 for the C# scripting. will discuss what we want our story to be and write out the vision for the game. Come up with questions for the Interviews
+
+3rd week, Wednesday 1:00PM - Discussed what our personas will be and client, Changed our project to a 2d ACTION/RPG/Platformer game in unity. Discussed how our game will be and planned out how the game will work and the design of the game will be.
  
 
