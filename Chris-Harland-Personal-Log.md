@@ -3,6 +3,14 @@ By next week hoping to talk to DR. LI about getting the project approved and bei
 
 2nd week, Wednesday 1:00PM - discussed what our ACTION/RPG game will be like. agreed to use the Unity Game Engine for our game. next week will need to get everyone the same unity on their laptop and visual studio community edition 2017 for the C# scripting. will discuss what we want our story to be and write out the vision for the game. Come up with questions for the Interviews
 
-3rd week, Wednesday 1:00PM - Discussed what our personas will be and client, Changed our project to a 2d ACTION/RPG/Platformer game in unity. Discussed how our game will be and planned out how the game will work and the design of the game will be.
+3rd week, Wednesday 1:00PM - Discussed what our personas will be and client, Changed our project to a  ACTION/RPG/Platformer game in unity. Discussed how our game will be and planned out how the game will work and the design of the game will be.
+
+4th week, Wednesday 9/20 1:00PM - discussed about personas,  talked about how the story will be, overall milestone goals on how to complete the game.
+
+indiv:
+1. Interviewed Travis from HYVEE about game
+
+next week:
+1. Get main story all typed out and quests figured out to be able to start building the would.
  
 
