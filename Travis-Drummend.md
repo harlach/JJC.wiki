@@ -1,3 +1,4 @@
+Sorry about the Photo, didn't think GitHub wiki would be this dumb
 ![](https://user-images.githubusercontent.com/31423720/30769693-e9c04b52-9fe3-11e7-9cd1-a49b0cd769de.jpg)
 
 Travis Drummend is a 34 year old Assistant manager at HyVee.
