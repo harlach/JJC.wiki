@@ -8,3 +8,8 @@ Second Meeting:
 Third Meeting: 9/18/2017 - 1:00 P.M.
     During this meeting, we further discussed the overall layout of the game, possible story options, different systems that will implemented in the game, and the personas for the upcoming milestone due on the 25th. As for my individual progression, I downloaded the Unity platform and began familiarizing with the different features available within it.
 
+Fourth Meeting: 9/20/2017 - 1:00 P.M.
+    This week we discussed the milestone, which included who we should look at interviewing when building the personas for our project. After discussing different options, we finally decided that we should interview two individuals of differing age groups to fulfill these requirements. As for my individual work, I continued looking at the different applications within Unity. 
+
+
+
