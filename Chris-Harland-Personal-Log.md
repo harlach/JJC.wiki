@@ -10,7 +10,7 @@ By next week hoping to talk to DR. LI about getting the project approved and bei
 indiv:
 1. Interviewed Travis from HYVEE about game
 
-next week:
+Team next week:
 1. Get main story all typed out and quests figured out to be able to start building the would.
  
 
