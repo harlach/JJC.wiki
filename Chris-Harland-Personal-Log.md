@@ -1,3 +1,11 @@
+5th week, Wednesday 9/27 1:00PM - discussed about the story of the game, how the game will be played, things in the game, about how the tutorial will go and about the 1st quest that the player will do. Chris/James/Jon/Seth
+
+indiv: 
+1. talked about the 1st quest
+
+team next week:
+1. make the tutorial world.
+
 4th week, Wednesday 9/20 1:00PM - discussed about personas,  talked about how the story will be, overall milestone goals on how to complete the game.
 
 indiv:
