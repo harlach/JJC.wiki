@@ -4,7 +4,7 @@ indiv:
 1. talked about the 1st quest
 
 team next week:
-1. make the tutorial world.
+1. make the tutorial world. begin coding the systems that would make the tutorial be complete.
 
 4th week, Wednesday 9/20 1:00PM - discussed about personas,  talked about how the story will be, overall milestone goals on how to complete the game.
 
