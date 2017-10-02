@@ -1,11 +1,9 @@
 Fifth Meeting: 09/27/2017 1:00 P.M.
 
 Team Progression:
-
 Discussed story-board topics and progression. Also discussed the implementation of assets and inventory system.
 
 Individual Accomplishment:
-
 nothing of note for this week.
 
 Individual Task for next week(10/04/2017):
