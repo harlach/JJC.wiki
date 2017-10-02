@@ -1,7 +1,7 @@
 Fifth Meeting: 09/27/2017 1:00 P.M.
 
 Team Progression:
-Discussed story-board topics and progression. Also discussed the implementation of assets and inventory system.
+Discussed story-board topics and progression with Chris and James. Also discussed the implementation of assets and inventory system.
 
 Individual Accomplishment:
 Nothing of note for this week.
