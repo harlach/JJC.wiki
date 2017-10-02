@@ -4,7 +4,7 @@ Team Progression:
 Discussed story-board topics and progression. Also discussed the implementation of assets and inventory system.
 
 Individual Accomplishment:
-nothing of note for this week.
+Nothing of note for this week.
 
 Individual Task for next week(10/04/2017):
 
@@ -15,6 +15,8 @@ b.Implement placeholder sprites for tutorial area.
 c.Implement movement for sprites.
 
 d.Implement terrain images for tutorial area.
+
+
 
 First Meeting:
     During our first meeting, our group exchanged contact information and began discussing some possible project topics.
