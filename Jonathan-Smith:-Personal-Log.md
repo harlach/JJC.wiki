@@ -7,19 +7,10 @@ Individual Accomplishment:
 Nothing of note for this week.
 
 Individual Task for next week(10/04/2017):
-
 a.Collaborate on tutorial.
-
 b.Implement placeholder sprites for tutorial area.
-
 c.Implement movement for sprites.
-
 d.Implement terrain images for tutorial area.
-
-
-
-
-
 
 First Meeting:
     During our first meeting, our group exchanged contact information and began discussing some possible project topics.
