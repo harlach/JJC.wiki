@@ -1,3 +1,11 @@
+6th week, Wednesday 10/4 6:00PM - used unity to try and build the game, discovered it would be harder to build the game we thought to do, came up with a different way, now full on 3d game, came up with what we want to show for our Hello World presentation. Chris/Jon/James had basketball tryouts
+
+indiv: 
+1. terrain and in game tutorial information for Sunday night meeting to get hello world presentation to work.
+
+team next week:
+1. Get hello world presentation complete on Sunday, present it and start working on getting level transition and get act 1 world going.
+
 5th week, Wednesday 9/27 1:00PM - discussed about the story of the game, how the game will be played, things in the game, about how the tutorial will go and about the 1st quest that the player will do. Chris/James/Jon/Seth
 
 indiv: 
