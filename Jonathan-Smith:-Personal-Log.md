@@ -20,6 +20,8 @@ b. Add player-model animations.
 
 c. Add notifications to tutorial.
 
+
+
 Fifth Meeting: 09/27/2017 1:00 P.M.
 
 Team Progression:
