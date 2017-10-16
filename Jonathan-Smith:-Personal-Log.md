@@ -7,12 +7,17 @@ Team Progression:
 Compiled code with Chris to create tutorial level. Discussed adding animations to go along with player movement as well as adding UI and notifications.
 
 Individual Accomplishment:
+
 a. Created Script for camera.
+
 b. Created Script for player movement.
 
 Individual Task for next week(10/16/2017)
+
 a. Add UI to tutorial.
+
 b. Add player-model animations.
+
 c. Add notifications to tutorial.
 
 Fifth Meeting: 09/27/2017 1:00 P.M.
