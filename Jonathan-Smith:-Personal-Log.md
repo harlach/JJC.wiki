@@ -20,7 +20,7 @@ b. Add player-model animations.
 
 c. Add notifications to tutorial.
 
-//End of 6th Entry.
+//End of 6th Entry. ////////////////////////////////////////////////////////////////////////////////////
 
 Fifth Meeting: 09/27/2017 1:00 P.M.
 
@@ -39,6 +39,7 @@ b.Implement placeholder sprites for tutorial area.
 c.Implement movement for sprites.
 
 d.Implement terrain images for tutorial area.
+//End of 5th Entry. ////////////////////////////////////////////////////////////////////////////////
 
 First Meeting:
     During our first meeting, our group exchanged contact information and began discussing some possible project topics.
