@@ -1,3 +1,5 @@
+Seventh Meeting: 10/13/2017
+
 Sixth Meeting: 10/08/2017 6:00 P.M.
 Team Progression:
 Compiled code with Chris to create tutorial level. Discussed adding animations to go along with player movement as well as adding UI and notifications.
