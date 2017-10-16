@@ -39,6 +39,7 @@ b.Implement placeholder sprites for tutorial area.
 c.Implement movement for sprites.
 
 d.Implement terrain images for tutorial area.
+
 //End of 5th Entry. ////////////////////////////////////////////////////////////////////////////////
 
 First Meeting:
