@@ -1,3 +1,22 @@
+7th week, Friday 10/13 6:00PM - tried putting fixing animations, instead figured out how to get collisions to work.
+
+indev:
+1. get collisions implemented
+
+team next week:
+1. get ACT 1 Terrain created
+2. collisions
+3. main menu
+4. GUI
+
+6th week, Sunday 10/8 5:00PM - fit together what people had worked on into a demo to show in class CHRIS/JON
+
+indiv:
+1. created the terrain and placed ingame assets
+
+team next week:
+1. get collisions implemented
+
 6th week, Wednesday 10/4 6:00PM - used unity to try and build the game, discovered it would be harder to build the game we thought to do, came up with a different way, now full on 3d game, came up with what we want to show for our Hello World presentation. Chris/Jon/James had basketball tryouts
 
 indiv: 
