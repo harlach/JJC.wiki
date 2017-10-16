@@ -1,8 +1,24 @@
 Seventh Meeting: 10/13/2017 6:00 P.M.
 
+Team Progression:
+Added collision to player model, so that the player will be unable to pass through terrain objects. Discussed implementation of Main Menu and method to load from Tutorial into Act 1.
+
+Individual Accomplishment:
+
+a. Implemented simple Main Menu Screen.
+
+b. Partially addressed animations for player character model.
+
+Individual Task for next week(10/23/2017):
+
+a. Finish adjusting player animations.
+
+b. Implement loading from Tutorial to Act1.
+
+//End of 7th Entry. /////////////////////////////////////////////////////////////////////////////////////
 
 Sixth Meeting: 10/08/2017 6:00 P.M.
-
+ 
 Team Progression:
 Compiled code with Chris to create tutorial level. Discussed adding animations to go along with player movement as well as adding UI and notifications.
 
@@ -12,7 +28,7 @@ a. Created Script for camera.
 
 b. Created Script for player movement.
 
-Individual Task for next week(10/16/2017)
+Individual Task for next week(10/16/2017):
 
 a. Add UI to tutorial.
 
