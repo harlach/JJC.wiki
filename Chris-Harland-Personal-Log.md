@@ -1,4 +1,16 @@
-7th week, Friday 10/13 6:00PM - tried putting fixing animations, instead figured out how to get collisions to work.
+8th week, Wednesday 10/18 6:00PM - fixed console errors, updated computers with latest build, added main menu Chris/Jon/James
+
+indev:
+1. Act 1 collision using invisible boxes
+
+team next week:
+1. get ACT 1 terrain created Chris
+2. get scene transition completed Jon
+3. get tutorial text to pop up James
+4. implement path-finding collisions Chris
+5. get GUI implemented Jon
+
+7th week, Friday 10/13 6:00PM - tried putting fixing animations, instead figured out how to get collisions to work. Chris/Jon
 
 indev:
 1. get collisions implemented
