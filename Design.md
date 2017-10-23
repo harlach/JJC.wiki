@@ -69,3 +69,13 @@ b. E-Keyboard Key - Allows player character to interact with the game world.
 
 c. Left-Mouse Button - Allows player character to attack when clicked.
 
+![](https://user-images.githubusercontent.com/31423720/31857778-37093e58-b6ac-11e7-9037-4002d4bf7af8.png)
+
+Possible Enemies - Player character will encounter these throughout game.
+
+a. Tutorial - contains test cow for player character to practice against. (Duke Sir-Loin of House T-Bone)
+
+b. Act-1(1st Quest) - Rats will be encountered in a basement.
+
+c. Additional Acts(Acts 1-3)(yet to be determined) - Evil Knights, King LI, Wolves, Orcs, Goblins, Bandits.
+
