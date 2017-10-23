@@ -8,7 +8,7 @@ b. Load Game Button - loads a game previously saved by player. (Possible Autosav
 
 c. Exit Button - closes the game application.
 
-d. Menu Extras - menu will have a background image and appropriate music. (To be chosen at a later date.)
+d. Menu Extras - menu will have a background image(with the Game Logo) and appropriate music. (To be chosen at a later date.)
 
 ![](https://user-images.githubusercontent.com/31423720/31857175-8a3349ee-b69c-11e7-87cc-0dee0580f4e9.png)
 
