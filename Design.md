@@ -35,7 +35,7 @@ c. Inventory Bar Area (bottom-center) - displays player quick-slot items. (Numbe
 ![](https://user-images.githubusercontent.com/31423720/31857352-267c21a4-b6a2-11e7-8971-bc9ed1983f6b.png)
 
 Game Structure - Player begins in the Tutorial Area and progresses through Acts 1-3 (Each Act being a separate).
-Within each Act, the player must complete all of the main quests to progress onto the next. There will also be side quests in each Act, but they are optional and need not be completed to progress the story. After Acts 1-3 are completed, a final boss must be confronted by the player in a final, unique area.
+Within each Act, the player must complete all of the main quests to progress onto the next. There will also be side quests in each Act, but they are optional and need not be completed to progress the story. After Acts 1-3 are completed, a final boss must be confronted by the player in a final, unique area(Act areas: Forrest area, castle final boss area, desert area, mountain area).
 
 ![](https://user-images.githubusercontent.com/31423720/31857585-b902219a-b6a7-11e7-86c6-2f0b3b48e61a.png)
 
