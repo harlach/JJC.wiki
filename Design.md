@@ -15,3 +15,10 @@ c. Exit Game Button - closes the game application.
 
 ![](https://user-images.githubusercontent.com/31423720/31857253-130f1aa2-b69f-11e7-80ea-57a2c30852b3.png)
 
+In-Game UI - will display during gameplay.
+a. Health Indication Area (top-left corner) - displays the current health of the player.
+b. Objective Area (top-right) - displays the current game objective for player. (1 active quest allowed.)
+c. Inventory Bar Area (bottom-center) - displays player quick-slot items. (Number of slots to be chosen later.)
+
+
+a.
