@@ -59,5 +59,13 @@ b. Possible Health Items - Restore player health on use (Potency varies among it
 
 c. Buff Items (Being Debated) - For a limited time, these items will buff player health, damage, or damage-resistance.
 
+![](https://user-images.githubusercontent.com/31423720/31857635-d86dbbba-b6a8-11e7-9bb5-f9be2c18c4b5.png)
 
+Player Controls - Used by player to move/interact with the game world. (inventory bar will use number keys 1-9)
+
+a. Player Movement Keys(WASD) - Moves player model around the game world.
+
+b. E-Keyboard Key - Allows player character to interact with the game world.
+
+c. Left-Mouse Button - Allows player character to attack when clicked.
 
