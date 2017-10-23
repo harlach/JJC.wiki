@@ -4,7 +4,7 @@ Main Menu Screen- 1st thing players will see upon launching game.
 
 a. New Game Button - will start the player off in the tutorial level.
 
-b. Load Game Button - loads a game previously saved by player. (Possible Autosave Feature.)
+b. Load Game Button - loads a game previously saved by player. (Possible Autosave Feature when loading into new Scenes.)
 
 c. Exit Button - closes the game application.
 
