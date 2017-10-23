@@ -12,3 +12,6 @@ Escape Key Menu - menu appears when player presses the Esc key on keyboard. (Und
 a. Save Game Button - saves current progress when player selects.
 b. Load Game Button - loads previous saves when player selects.
 c. Exit Game Button - closes the game application.
+
+![](https://user-images.githubusercontent.com/31423720/31857253-130f1aa2-b69f-11e7-80ea-57a2c30852b3.png)
+
