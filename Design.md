@@ -30,3 +30,5 @@ b. Objective Area (top-right) - displays the current game objective for player. 
 
 c. Inventory Bar Area (bottom-center) - displays player quick-slot items. (Number of slots to be chosen later.)
 
+![](https://user-images.githubusercontent.com/31423720/31857352-267c21a4-b6a2-11e7-8971-bc9ed1983f6b.png)
+
