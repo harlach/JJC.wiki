@@ -38,10 +38,15 @@ Within each Act, the player must complete all of the main quests to progress ont
 ![](https://user-images.githubusercontent.com/31423720/31857585-b902219a-b6a7-11e7-86c6-2f0b3b48e61a.png)
 
 Shop System - displays when player wishes to buy items.
+
 a. Each Act will have a separate shop.
+
 b. Displays player coin amount to the right of buy window.
+
 c. Player highlights items for purchase in Shop Item window (ListBox).
+
 d. Player clicks Buy Button to purchase a single quantity of the selected ListBox item.
+
 e. Player can only hold a predetermined quantity of each item at any given time.
 
  
