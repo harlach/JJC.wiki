@@ -57,3 +57,7 @@ a. Coin - Enemies will randomly drop Coins, which can be used to purchase items 
 
 b. Possible Health Items - Restore player health on use (Potency varies among items).
 
+c. Buff Items (Being Debated) - For a limited time, these items will buff player health, damage, or damage-resistance.
+
+
+
