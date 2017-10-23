@@ -79,3 +79,12 @@ b. Act-1(1st Quest) - Rats will be encountered in a basement.
 
 c. Additional Acts(Acts 1-3)(yet to be determined) - Evil Knights, King LI, Wolves, Orcs, Goblins, Bandits.
 
+![](https://user-images.githubusercontent.com/31423720/31857827-0afa4356-b6ad-11e7-8992-25ff04a7d723.png)
+
+Quest Implementation - How the game quests could be structured.
+
+a. Receiving Quests - NPC's will have a marker above their head to indicate available quests.
+
+b. Quest Completion - Player character should enter a separate area, navigate a predetermined area, complete objectives(defeat enemies, collect items, etc).
+
+c. End of Quests - Player character returns to the NPC who gave them the quest and receives a possible reward along with dialog to complete quest. 
