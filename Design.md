@@ -1,6 +1,7 @@
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
 Main Menu Screen- 1st thing players will see upon launching game.
+
 a. New Game Button - will start the player off in the tutorial level.
 
 b. Load Game Button - loads a game previously saved by player. (No Autosave Feature.)
