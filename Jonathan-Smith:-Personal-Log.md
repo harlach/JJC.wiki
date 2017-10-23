@@ -1,3 +1,22 @@
+Eighth Meeting: 10/18/2017 6:00 P.M.
+
+Team Progression: 
+Passed out up-to-date game files to fellow group members, and adjusted player movement animations.
+
+Individual Accomplishment:
+
+a. Finished adjusting player movement animations.
+
+b. Began work on code to transition from one scene to another.
+
+Individual Task for next week(10/30/2017):
+
+a. Work on loading between scenes.
+
+b. Work on finishing loading bar for loading screen.
+
+//End of 8th Entry.///////////////////////////////////////////////////////////////////////////////////////////
+
 Seventh Meeting: 10/13/2017 6:00 P.M.
 
 Team Progression:
