@@ -34,3 +34,14 @@ c. Inventory Bar Area (bottom-center) - displays player quick-slot items. (Numbe
 
 Game Structure - Player begins in the Tutorial Area and progresses through Acts 1-3 (Each Act being a separate).
 Within each Act, the player must complete all of the main quests to progress onto the next. There will also be side quests in each Act, but they are optional and need not be completed to progress the story. After Acts 1-3 are completed, a final boss must be confronted by the player in a final, unique area.
+
+![](https://user-images.githubusercontent.com/31423720/31857585-b902219a-b6a7-11e7-86c6-2f0b3b48e61a.png)
+
+Shop System - displays when player wishes to buy items.
+a. Each Act will have a separate shop.
+b. Displays player coin amount to the right of buy window.
+c. Player highlights items for purchase in Shop Item window (ListBox).
+d. Player clicks Buy Button to purchase a single quantity of the selected ListBox item.
+e. Player can only hold a predetermined quantity of each item at any given time.
+
+ 
