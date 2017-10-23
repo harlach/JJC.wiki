@@ -1,7 +1,20 @@
+9th week, Monday 10/23 5:00PM - did the design milestone before class. Chris/Jon
+
+indev:
+1. created the diagrams and uploaded the pictures beforehand
+
+team next week:
+1. get ACT 1 terrain created Chris
+2. get scene transition completed Jon
+3. get tutorial text to pop up James
+4. implement path-finding collisions Chris
+5. get GUI implemented Jon
+
 8th week, Wednesday 10/18 6:00PM - fixed console errors, updated computers with latest build, added main menu Chris/Jon/James
 
 indev:
 1. Act 1 collision using invisible boxes
+2. helped fix the animation of main character
 
 team next week:
 1. get ACT 1 terrain created Chris
