@@ -49,4 +49,11 @@ d. Player clicks Buy Button to purchase a single quantity of the selected ListBo
 
 e. Player can only hold a predetermined quantity of each item at any given time.
 
- 
+![](https://user-images.githubusercontent.com/31423720/31857721-15991708-b6ab-11e7-8288-9f03453ee07e.png)
+
+Possible Game Items - Found/bought throughout game.
+
+a. Coin - Enemies will randomly drop Coins, which can be used to purchase items from the shop.
+
+b. Possible Health Items - Restore player health on use (Potency varies among items).
+
