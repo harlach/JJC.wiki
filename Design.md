@@ -1,3 +1,5 @@
+Story Still Being Crafted, along with game development
+
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
 Main Menu Screen- 1st thing players will see upon launching game.
