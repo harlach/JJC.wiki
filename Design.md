@@ -1,4 +1,4 @@
-Story Still Being Crafted with game development, Game being built Act to Act, Quest to Quest, building the game along with how the user would progress through the game.
+Story Still Being Crafted with game development, Game being built Act to Act, Quest to Quest, building the game along with how the user would progress through the game. The more of the game is made, the faster it will be developed
 
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
