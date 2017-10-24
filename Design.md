@@ -1,4 +1,4 @@
-Story Still Being Crafted, along with game development
+Story Still Being Crafted, along with game development, Game being built Act to Act, Quest to Quest.
 
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
