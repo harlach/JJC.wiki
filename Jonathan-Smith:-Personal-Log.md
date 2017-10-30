@@ -17,7 +17,7 @@ b. Possibly add collision object to load from tutorial scene to Act1 scene.
 
 c. Possibly work on debugging movement script;
 
-//End of Ninth Entry.//////////////////////////////////////////////////////////////////////
+//End of Ninth Entry.//////////////////////////////////////////////////////////////////////////
 
 Eighth Meeting: 10/18/2017 6:00 P.M.
 
