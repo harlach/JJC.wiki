@@ -1,3 +1,24 @@
+Ninth Meeting: 10/29/2017 6:00 P.M.
+
+Team Progression:
+Worked on incorporating individual components into the main project.
+
+Individual Accomplishment:
+
+a. Created a generalized loading screen and script for use within the game.
+
+b. Attempted debugging of player movement and animation script.
+
+Individual Task for next week(11/06/2017)
+
+a. Create loading screen for introduction implementation.
+
+b. Possibly add collision object to load from tutorial scene to Act1 scene.
+
+c. Possibly work on debugging movement script;
+
+//End of Ninth Entry///////////////////////////////////////////////////////////////////////////////////////////
+
 Eighth Meeting: 10/18/2017 6:00 P.M.
 
 Team Progression: 
