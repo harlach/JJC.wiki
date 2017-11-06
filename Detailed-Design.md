@@ -12,6 +12,6 @@
 
 ![](https://user-images.githubusercontent.com/31423720/32463731-31eefefe-c303-11e7-9e01-c927a7a83f07.png)
 
-![](https://user-images.githubusercontent.com/31423720/32463731-31eefefe-c303-11e7-9e01-c927a7a83f07.png)
+![](https://user-images.githubusercontent.com/31423720/32463737-36fd461c-c303-11e7-9e5a-1594c71d44ca.png)
 
 ![](https://user-images.githubusercontent.com/31423720/32463748-40209d7a-c303-11e7-9f5a-84092d7ef133.png)
