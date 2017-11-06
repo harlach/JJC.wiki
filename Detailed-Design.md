@@ -34,3 +34,7 @@ Possible Dungeon design for linear like quests, with side quest areas, the 1st Q
 The open area design dungeon should be used for quests that have collecting or killing everyone type quests, for exploring and finding stuff as well. Enemies will be all over the different Dungeon Designs to challenge the player in the game
 
 ![](https://user-images.githubusercontent.com/31423720/32463748-40209d7a-c303-11e7-9f5a-84092d7ef133.png)
+
+There will be a Shop in all 3 ACTS so that the player can buy health items and buffs/other items
+
+![](https://user-images.githubusercontent.com/31423720/31857585-b902219a-b6a7-11e7-86c6-2f0b3b48e61a.png)
