@@ -19,7 +19,7 @@ still working on transitions
 indiv:
 1. tried doing Pathfinding collision, instead will do Block collision which should be easier, will need to create script to self right player if fall over
 
-team:
+indev next week:
 1. Act 1 + the Transition to Act 1
 2. Block Collision
 
