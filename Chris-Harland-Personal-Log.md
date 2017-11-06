@@ -1,13 +1,19 @@
 11/6/2017
+
 Team Progression: Literally did all of the milestones
 
 indev:
+
 Did the Detailed design
+
 Jon did the requirements
 
 11/5/2017
+
 team Progression:
+
 FIXED PLAYER MOVEMENT!
+
 still working on transitions
 
 indiv:
