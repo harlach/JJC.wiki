@@ -9,7 +9,7 @@
 9. Game story is conveyed to player through slideshows.
 10. Enemy models travel according to a predetermined path.
 
-Problems that could arise
+//Problems that could arise///////////////////////////////////////////////////////////////////////////////////
 
 1. Player can save/load game progress.
 2. Player model loads into game level at appropriate location.
