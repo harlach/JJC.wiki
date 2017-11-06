@@ -1,6 +1,6 @@
 How The Game is Structured
 ![](https://user-images.githubusercontent.com/31423720/31857352-267c21a4-b6a2-11e7-8971-bc9ed1983f6b.png)
-
+The First thing the Player will see when loading the game
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
 ![](https://user-images.githubusercontent.com/31423720/32463714-2638f57e-c303-11e7-96e5-aad098bb6ffc.png)
