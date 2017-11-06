@@ -30,7 +30,7 @@ Tried fixing player movement
 individual:
 1. Created Act 1
 2. partially implemented collisions
-3. Crashed and broke my unity project. had to copy from john witch meant everything I did was for nothing
+3. Crashed and broke my unity project. had to copy from jon witch meant everything I did was for nothing
 
 next week:
 1. redo everything that I did last week.
