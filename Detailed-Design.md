@@ -9,7 +9,7 @@ The Transition with Slide Show that will show the story before a level
 
 ![](https://user-images.githubusercontent.com/31423720/32463714-2638f57e-c303-11e7-96e5-aad098bb6ffc.png)
 
-
+In game ui that the player will see when playing the game(Will use health bar because it is easier to implement)
 
 ![](https://user-images.githubusercontent.com/31423720/31857253-130f1aa2-b69f-11e7-80ea-57a2c30852b3.png)
 
