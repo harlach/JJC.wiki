@@ -31,4 +31,6 @@ Possible Dungeon design for linear like quests, with side quest areas, the 1st Q
 
 ![](https://user-images.githubusercontent.com/31423720/32463737-36fd461c-c303-11e7-9e5a-1594c71d44ca.png)
 
+The open area design dungeon should be used for quests that have collecting or killing everyone type quests, for exploring and finding stuff as well.
+
 ![](https://user-images.githubusercontent.com/31423720/32463748-40209d7a-c303-11e7-9f5a-84092d7ef133.png)
