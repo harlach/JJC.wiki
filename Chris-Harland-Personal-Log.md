@@ -1,3 +1,27 @@
+11/5/2017
+team Progression:
+FIXED PLAYER MOVEMENT!
+still working on transitions
+
+indiv:
+1. tried doing Pathfinding collision, instead will do Block collision which should be easier, will need to create script to self right player if fall over
+
+team:
+1. Act 1 + the Transition to Act 1
+2. Block Collision
+
+10/29/2017
+Team Progression:
+Tried fixing player movement
+
+individual:
+1. Created Act 1
+2. partially implemented collisions
+3. Crashed and broke my unity project. had to copy from john witch meant everything I did was for nothing
+
+next week:
+1. redo everything that I did last week.
+
 9th week, Monday 10/23 5:00PM - did the design milestone before class. Chris/Jon
 
 indev:
