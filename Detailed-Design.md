@@ -7,7 +7,7 @@ The First thing the Player will see when loading the game
 
 ![](https://user-images.githubusercontent.com/31423720/31857129-183fe4ba-b69b-11e7-8857-e18a9fe1747d.png)
 
-The Transition with Slide Show that will show the story before a level
+The Transition with Slide Show that will show the story before The ACTS as well as tell the backstory before the tutorial and also after defeating a boss on a Act and then transitioning onto another ACT
 
 ![](https://user-images.githubusercontent.com/31423720/32463714-2638f57e-c303-11e7-96e5-aad098bb6ffc.png)
 
