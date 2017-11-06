@@ -23,6 +23,8 @@ The tutorial area design, will teach the Player how to play the game
 
 ![](https://user-images.githubusercontent.com/31423720/32463724-2cfcdd62-c303-11e7-94f2-8cab8d456d9d.png)
 
+Very Begging of ACT 1, only shown what we have planed, it will be a forestry City Area
+
 ![](https://user-images.githubusercontent.com/31423720/32463731-31eefefe-c303-11e7-9e01-c927a7a83f07.png)
 
 ![](https://user-images.githubusercontent.com/31423720/32463737-36fd461c-c303-11e7-9e5a-1594c71d44ca.png)
