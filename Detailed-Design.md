@@ -27,6 +27,8 @@ Very Begging of ACT 1, only shown what we have planed, it will be a forestry Cit
 
 ![](https://user-images.githubusercontent.com/31423720/32463731-31eefefe-c303-11e7-9e01-c927a7a83f07.png)
 
+Possible Dungeon design for linear like quests, with side quest areas, the 1st Quest the player undertakes should go into a basement and should be linear like this design.
+
 ![](https://user-images.githubusercontent.com/31423720/32463737-36fd461c-c303-11e7-9e5a-1594c71d44ca.png)
 
 ![](https://user-images.githubusercontent.com/31423720/32463748-40209d7a-c303-11e7-9f5a-84092d7ef133.png)
