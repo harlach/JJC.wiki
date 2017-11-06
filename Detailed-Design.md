@@ -1,3 +1,5 @@
+NONE OF THE ITEMS ARE PIXEL ACCRUATE BECAUSE IT THE MENU'S AND OTHER ITEMS CAN CHANGE DURING THE POLISHING STAGE OF GAME DEVELOPMENT
+
 How The Game is Structured
 ![](https://user-images.githubusercontent.com/31423720/31857352-267c21a4-b6a2-11e7-8971-bc9ed1983f6b.png)
 
@@ -12,6 +14,8 @@ The Transition with Slide Show that will show the story before a level
 In game ui that the player will see when playing the game(Will use health bar because it is easier to implement)
 
 ![](https://user-images.githubusercontent.com/31423720/31857253-130f1aa2-b69f-11e7-80ea-57a2c30852b3.png)
+
+The Pause / Escape Key screen that the player will see
 
 ![](https://user-images.githubusercontent.com/31423720/31857175-8a3349ee-b69c-11e7-87cc-0dee0580f4e9.png)
 
