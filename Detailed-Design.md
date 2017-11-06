@@ -19,6 +19,8 @@ The Pause / Escape Key screen that the player will see
 
 ![](https://user-images.githubusercontent.com/31423720/31857175-8a3349ee-b69c-11e7-87cc-0dee0580f4e9.png)
 
+The tutorial area design, will teach the Player how to play the game
+
 ![](https://user-images.githubusercontent.com/31423720/32463724-2cfcdd62-c303-11e7-94f2-8cab8d456d9d.png)
 
 ![](https://user-images.githubusercontent.com/31423720/32463731-31eefefe-c303-11e7-9e01-c927a7a83f07.png)
