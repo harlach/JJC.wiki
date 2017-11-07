@@ -1,3 +1,19 @@
+Tenth Meeting: 11/05/2017 6:00 P.M.
+
+Team Progression:
+Discussed future individual responsibilities and finished debugging player movement animations.
+
+Individual Accomplishment:
+
+a. implemented slideshow framework for new game introduction.
+
+Individual Task for next week(11/13/2017)
+
+a. Begin implementation of player UI overlay.
+
+//End of Tenth Entry.///////////////////////////////////////////////////////////////////////
+
+
 Ninth Meeting: 10/29/2017 6:00 P.M.
 
 Team Progression:
@@ -15,7 +31,7 @@ a. Create loading screen for introduction implementation.
 
 b. Possibly add collision object to load from tutorial scene to Act1 scene.
 
-c. Possibly work on debugging movement script;
+c. Possibly work on debugging movement script.
 
 //End of Ninth Entry.//////////////////////////////////////////////////////////////////////////
 
