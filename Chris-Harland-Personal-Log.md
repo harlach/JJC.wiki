@@ -7,7 +7,7 @@ Team: Did Milestone 9
 11/12/17
 Team: Combined everything everyone did for the week
 
-indev: Tranistion Between Tutorial and Act 1
+indev: Transition Between Tutorial and Act 1
        Transition Screen between Tutorial and Act 1
 
 Next week: Fully implement Act 1
