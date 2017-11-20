@@ -1,3 +1,19 @@
+11/20/17
+Team: Did Milestone 10
+
+11/19/17 
+Team: Did Milestone 9
+
+11/12/17
+Team: Combined everything everyone did for the week
+
+indev: Tranistion Between Tutorial and Act 1
+       Transition Screen between Tutorial and Act 1
+
+Next week: Fully implement Act 1
+           Fully implement Quest 1 Dungeon
+
+
 11/6/2017
 
 Team Progression: Literally did all of the milestones
