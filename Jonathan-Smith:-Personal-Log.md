@@ -1,3 +1,33 @@
+Twelve Meeting: 11/19/2017 6:00 P.M.
+
+Team Progression: 
+Merged updated source code files.
+
+Individual Accomplishment:
+
+a. Created source code for interactive player health bar.
+
+Task for next week(11/27/2017)
+
+a. Continue developing player UI.
+
+
+Eleventh Meeting: 11/13/2017 6:00 P.M.
+
+Team Progression:
+Created health bar UI, and tutorial environment collisions.
+
+Individual Accomplishment:
+
+a. Created UI component for player health bar.
+
+Individual Task for next week(10/20/2017)
+
+a. Update source code to make player health bar interactive.
+
+//End of Eleventh Entry.///////////////////////////////////////////////////////////////////////////
+
+
 Tenth Meeting: 11/05/2017 6:00 P.M.
 
 Team Progression:
