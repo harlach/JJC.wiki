@@ -1,3 +1,27 @@
+Fourteenth Meeting:12/01/2017
+Team Progression:
+Added music components to scenes and preliminary modeling for Act 1 town.
+
+Individual Accomplishment:
+a. added music to Main, Transition, and Tutorial scenes.
+
+Task for next semester()
+a. implement enemy A.I.
+
+b. apply collision detection to both enemy and player models.
+//End of Entry Fourteen/////////////////////////////////////////////////////////////////////////////
+
+Thirteenth Meeting:11/25/2017 6:00 P.M.
+Team Progression:
+Added to transition screens and began implementation of Act 1 town.
+
+Individual Accomplishment:
+a. Added additional text to transition scenes.
+
+Task for next week(12/04/2017)
+a. begin adding music components to scenes.
+//End of Entry Thirteen//////////////////////////////////////////////////////////////////////////////
+
 Twelve Meeting: 11/19/2017 6:00 P.M.
 
 Team Progression: 
