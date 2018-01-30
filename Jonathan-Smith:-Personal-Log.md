@@ -9,6 +9,7 @@ Task for next semester()
 a. implement enemy A.I.
 
 b. apply collision detection to both enemy and player models.
+
 //End of Entry Fourteen///////////////////////////////////////////////////////////////////
 
 Thirteenth Meeting:11/25/2017 6:00 P.M.
