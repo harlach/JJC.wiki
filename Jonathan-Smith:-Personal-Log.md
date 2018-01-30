@@ -21,7 +21,8 @@ a. Added additional text to transition scenes.
 
 Task for next week(12/04/2017)
 a. begin adding music components to scenes.
-//End of Entry Thirteen//////////////////////////////////////////////////////////////////////////////
+
+//End of Entry Thirteen////////////////////////////////////////////////////////////////////
 
 Twelve Meeting: 11/19/2017 6:00 P.M.
 
