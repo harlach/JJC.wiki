@@ -1,3 +1,5 @@
+2-19-18 
+Did Church scene, Mayors manor scene, and got everything connected in game, also added music to everything, Win Scene added as well
 
 2-12-18
 Finished Basement, started and did tavern scene
