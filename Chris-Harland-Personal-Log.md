@@ -1,4 +1,7 @@
 
+2-12-18
+Finished Basement, started and did tavern scene
+
 2-5-18
 Started doing the Scene Basement
 
