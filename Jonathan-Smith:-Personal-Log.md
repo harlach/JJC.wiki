@@ -1,3 +1,43 @@
+
+Meeting: 2/19/2017
+Team Progression:
+Added side-area scenes to main game.
+
+Individual Accomplishment:
+a. added navigation meshes and A.I. script to side areas.
+
+//End of Entry//////////////////////////////////
+
+Meeting:2/12/2017
+Team Progression:
+side-area creation and A.I scripting
+
+Individual Accomplishment:
+a. created A.I. logic script
+
+Future Tasks:
+a. Incorporate side-areas into main game.
+
+//End of Entry///////////////////////////////////
+
+Meeting:2/05/2017
+Team Progression:
+began side-area creation and A.I. logic scripting.
+
+Individual Accomplishment: 
+began A.I. logic scripting.
+
+//End of Entry/////////////////////////////////////////////
+
+Meeting:2/29/2017
+Team Progression:
+added additional buildings to Act1 area
+
+Individual Accomplishment:
+nothing to add this week.
+
+//End of Entry//////////////////////////////////////////////
+
 Fourteenth Meeting:12/01/2017
 Team Progression:
 Added music components to scenes and preliminary modeling for Act 1 town.
