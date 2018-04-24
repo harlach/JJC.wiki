@@ -1,5 +1,7 @@
 Team Progress:
 
+March 20th surgery - April 24th Recovery from surgery
+ 
 ** * On the 12th we met as a group to finish Milestone 8: Architecture and to complete it.**
 
  *** On the 11th discussed when we would meet to complete Milestone 8. Then discussed whar we wanted to have done by the thanksgiving break **
